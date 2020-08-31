@@ -4,7 +4,7 @@ This release introduces new enhancements and bug fixes to Mizar:
 
 * Enhancements on core features include **Scaled Endpoint**, **Phantom Gateway** and **Host Endpoint**.
 * Integration with **Kubernetes** and **Arktos**.
-* Finished the design of **Zeta**, a distributed elastic middlebox platform. 
+* Finished the design of [**Zeta**](https://github.com/futurewei-cloud/mizar/blob/3f43f4467ed7abb6c284e3ecd1a7db15b48548e1/docs/design/dft.md), a distributed elastic middlebox platform. 
 * Build and test infra improvements and code refactoring.
 
 This release does not involve breaking changes to existing integrations.
