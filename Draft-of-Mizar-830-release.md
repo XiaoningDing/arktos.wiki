@@ -2,10 +2,10 @@
 
 This release introduces new enhancements and bug fixes to Mizar:
 
-* Management plane of **Scaled Endpoint** and **Phantom Gateway**.
-* Integration with Kubernetes and Arktos.
+* Enhancements on core features include **Scaled Endpoint**, **Phantom Gateway** and **Host Endpoint**.
+* Integration with **Kubernetes** and **Arktos**.
 * Finished the design of **Zeta**, a distributed elastic middlebox platform. 
-* Improvements to test environment and code refactoring.
+* Build and test infra improvements and code refactoring.
 
 This release does not involve breaking changes to existing integrations.
 
