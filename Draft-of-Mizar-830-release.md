@@ -2,15 +2,12 @@
 
 This release introduces new enhancements and bug fixes to Mizar:
 
-* New gRPC based CNI and Droplet Service
-* Added host endpoint for each node in Kubernetes Cluster.
-* Management Plane setup Phantom Gateway
-* Create a Scaled Endpoint for default Kubernetes Services.
-* Support for frontend to backend port translation in the Scaled Endpoint.
+* Management plane of Scaled Endpoint and Phantom Gateway.
+* Integration with Kubernetes and Arktos.
+* Finished the design of Zeta, a distributed elastic middlebox platform. 
 * Improvements to test-environment setup times
 
-This release does not involve breaking changes to existing
-integrations.
+This release does not involve breaking changes to existing integrations.
 
 ### Data Plane
 
