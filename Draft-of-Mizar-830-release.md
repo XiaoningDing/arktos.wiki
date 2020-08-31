@@ -2,10 +2,10 @@
 
 This release introduces new enhancements and bug fixes to Mizar:
 
-* Management plane of Scaled Endpoint and Phantom Gateway.
+* Management plane of **Scaled Endpoint** and **Phantom Gateway**.
 * Integration with Kubernetes and Arktos.
-* Finished the design of Zeta, a distributed elastic middlebox platform. 
-* Improvements to test-environment setup times
+* Finished the design of **Zeta**, a distributed elastic middlebox platform. 
+* Improvements to test environment and code refactoring.
 
 This release does not involve breaking changes to existing integrations.
 
@@ -14,8 +14,6 @@ This release does not involve breaking changes to existing integrations.
 * Scaled Endpoint Port Translation ([fb35376](https://github.com/futurewei-cloud/mizar/pull/196/commits/fb35376c281ea68e6885f93724f29c0a56bacd7a), [a26cfc3](https://github.com/futurewei-cloud/mizar/pull/196/commits/a26cfc3a7e378d7608ac28ebfc055e3cffc4bbef), [43289e3](https://github.com/futurewei-cloud/mizar/pull/196/commits/43289e37e4bab81085f6e44ef83fc17e89c1c7a6), [1808a30](https://github.com/futurewei-cloud/mizar/pull/196/commits/1808a302586cd5c6f47c5656a5bdfccb0125cbd4))
 
 * Phantom Gateway Fast Path Fix [d019484](https://github.com/futurewei-cloud/mizar/pull/189/commits/d019484d6f5de622fac202000f59516f751e1f13)
-
-
 
 ### Management plane
 
