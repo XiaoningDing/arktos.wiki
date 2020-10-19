@@ -33,9 +33,13 @@
 
   Maybe. In that case, multiple tenant partitions become transparent to kubelet or controllers. 
 
-* Should we partition by tenants or by resource types?
+* **Should we partition by tenants or by resource types?**
 
   Both have pros and cons. By tenant probably is better at fault isolation and management.
+
+* **Will the scale-out design adds management overhead?**
+
+  Yes we have to deploy many small partitions. But we don't have to.
 
 * **Some other optimizations**
 
