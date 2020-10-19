@@ -17,3 +17,19 @@
 * **Will the scale-out design add more workloads to kubelet?**
 
   No. It's same. A kubelet still talks to multiple API Server partitions **on demand**.
+
+* Will the API gateway become bottleneck?
+
+  No. API gateway has multiple identical instances. Instances can be added or removed any time based on traffic loads.
+  All API gateway instances share a same storage backend (probably just another etcd cluster). The store only persists tenant and cluster mapping.
+  If we do a simply calculation, let's say we support 1000 partitions (1K each) and 1 million tenant mappings (32 bytes each), the totally in-memory cache is just 33M.
+
+* **Can API gateway handle internal traffic as well?**
+
+  Maybe. In that case, multiple tenant partitions become transparent to kubelet or controllers. 
+
+* **Some other optimizations**
+
+  * In-memory heart-beat processing?
+
+  
